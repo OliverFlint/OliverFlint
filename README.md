@@ -7,7 +7,7 @@ I'm Oliver, I enjoy coding, family, rugby and horses.
 - 💬 Ask me about D365 and Power Platform development
 - 📫 How to reach me:
   - 🌐 [oliverflint.co.uk](https://www.oliverflint.co.uk/)
-  - 🐦 [@oliver_flint](https://twitter.com/oliver_flint)
+  - 🍵 [buy me a coffee](https://buymeacoffee.com/oliverflint)
 - ⚡ Fun fact: I once got 10 seconds of fame in the Royal Veriety Performance
 
 <!--
