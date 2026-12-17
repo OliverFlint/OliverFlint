@@ -4,7 +4,7 @@
 [![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=flat-square&logo=microsoftpowerautomate&logoColor=white)](https://www.microsoft.com/power-platform)
 [![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
 
-Solution Architect & Developer focusing on **Power Platform, Dataverse, and Azure** — with a soft spot for **TypeScript/JavaScript**, rugby, horses, and family time.
+Solution Architect & Developer focusing on **Power Platform, Dataverse, and Azure** — with a soft spot for **TypeScript/JavaScript**, rugby, hockey, horses, and family time.
 
 - 🔭 **Currently building:** Tooling and blogs for D365 & Power Platform, including the [Power Platform ToolBox](https://github.com/PowerPlatformToolBox)
 - 🌱 **Currently learning:** DevOps and ALM patterns for D365 and the Power Platform
