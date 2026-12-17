@@ -1,26 +1,27 @@
-### Hi there 👋
-I'm Oliver, I enjoy coding, family, rugby and horses.
+### Hi, I'm Oliver 👋
 
-- 🔭 I’m currently working on tooling and blogs for D365 and the Power Platform, including the [Power Platform ToolBox](https://www.powerplatformtoolbox.com/)
-- 🌱 I’m currently learning lots about devops and ALM for D365 and the Power Platform
-- 👯 I’m looking to collaborate on anything i feel excited about
-- 💬 Ask me about D365 and Power Platform development
-- 📫 How to reach me:
-  - 🌐 [oliverflint.co.uk](https://www.oliverflint.co.uk/)
-  - 🍵 [buy me a coffee](https://buymeacoffee.com/oliverflint)
-- ⚡ Fun fact: I once got 10 seconds of fame in the Royal Veriety Performance
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=flat-square&logo=microsoftpowerautomate&logoColor=white)](https://www.microsoft.com/power-platform)
+[![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
 
-<!--
-**OliverFlint/OliverFlint** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solution Architect & Developer focusing on **Power Platform, Dataverse, and Azure** — with a soft spot for **TypeScript/JavaScript**, rugby, horses, and family time.
 
-Here are some ideas to get you started:
+- 🔭 **Currently building:** Tooling and blogs for D365 & Power Platform, including the [Power Platform ToolBox](https://github.com/PowerPlatformToolBox)
+- 🌱 **Currently learning:** DevOps and ALM patterns for D365 and the Power Platform
+- 👯 **Open to collaborating on:** Power Platform ToolBox plugins, Dataverse TypeScript tooling, and developer-experience projects
+- 💬 **Ask me about:** D365, Power Platform development, and Dataverse web resources
+- ⚡ **Fun fact:** I once got 10 seconds of fame in the Royal Variety Performance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Projects
+- **[Power Platform ToolBox](https://www.powerplatformtoolbox.com/)** — Modern cross-platform desktop companion for Power Platform customization, configuration, and community tools
+- **[XrmTypesGen](https://github.com/OliverFlint/XrmTypesGen)** — A TypeScript type declaration generator for Dynamics 365
+- **[dataverse-dev-proxy](https://github.com/OliverFlint/dataverse-dev-proxy)** — Serve and debug local JS web resources live in Dataverse without deploying on every change
+
+#### GitHub Activity
+[![OliverFlint's GitHub Stats](https://github-stats-extended.vercel.app/api?username=OliverFlint&hide_title=true&hide_border=true&bg_color=00000000&text_color=6e7681&icon_color=742774&hide=contribs,prs)](https://github.com/OliverFlint)
+
+#### Connect with me
+- 🌐 Website & Blog: [oliverflint.co.uk](https://www.oliverflint.co.uk/)
+- 💼 LinkedIn: [in/oliverflint](https://www.linkedin.com/in/oliverflint)
+- 🐦 X: [@oliver_flint](https://x.com/oliver_flint)
+- 🍵 Support my work: [Buy me a coffee](https://www.buymeacoffee.com/oliverflint)
